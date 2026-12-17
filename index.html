@@ -3,61 +3,157 @@
 <title>Лидоскоп — заказы для фрилансеров из Telegram без фейков</title><meta name="description" content="Бот Лидоскоп читает ~100 Telegram-чатов, убирает фейки и перекупов и присылает заказы твоей ниши: дизайн, видеомонтаж, SMM, разработка, тексты. Бесплатно.">
 
 <meta property="og:title" content="Лидоскоп — заказы для фрилансеров из Telegram без фейков"><meta property="og:description" content="Бот Лидоскоп читает ~100 Telegram-чатов, убирает фейки и перекупов и присылает заказы твоей ниши: дизайн, видеомонтаж, SMM, разработка, тексты. Бесплатно."><meta property="og:type" content="website"><meta property="og:locale" content="ru_RU">
-<meta name="theme-color" content="#12062e"><link rel="icon" href="favicon.svg" type="image/svg+xml"><style>*{box-sizing:border-box}body{margin:0;font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#efeaff;background:#12062e radial-gradient(ellipse at 30% -10%,#3b1789 0,#12062e 60%) no-repeat}
-a{color:#c6f432}.wrap{max-width:860px;margin:0 auto;padding:0 18px}header{display:flex;align-items:center;gap:12px;padding:18px 0}header a{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;font-weight:800;font-size:22px}
-h1{font-size:clamp(28px,5vw,42px);line-height:1.15;margin:18px 0 10px}h2{font-size:24px;margin:36px 0 12px}.lead{color:#cfc3f5;font-size:19px}
-.cta{display:inline-block;background:#c6f432;color:#1d0f45;font-weight:800;padding:14px 22px;border-radius:14px;text-decoration:none;margin:12px 0;box-shadow:0 0 24px #c6f43255}
-nav.niches{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}nav.niches a{background:#2a1466;border:1px solid #4b2a9a;color:#efeaff;padding:8px 14px;border-radius:999px;text-decoration:none;font-size:15px}nav.niches a.on{background:#c6f432;color:#1d0f45;font-weight:700}
-.card{background:#1f0d4acc;border:1px solid #3d2283;border-radius:18px;padding:18px 20px;margin:14px 0}.card .t{font-weight:800}.card .b{color:#c6f432;font-weight:700}.card blockquote{margin:10px 0;padding-left:14px;border-left:3px solid #c6f432;white-space:pre-line;color:#e4ddff}
-.card .m{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;align-items:center;color:#a99bd6;font-size:14px}.card .m a{background:#c6f432;color:#1d0f45;font-weight:700;padding:9px 14px;border-radius:12px;text-decoration:none;font-size:15px}
-.ok{color:#c6f432}.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}.steps div{background:#1f0d4a;border:1px solid #3d2283;border-radius:16px;padding:16px}
-footer{color:#8f82bd;font-size:14px;padding:40px 0}details{background:#1f0d4a;border-radius:14px;padding:12px 16px;margin:8px 0}summary{cursor:pointer;font-weight:700}
-html{scroll-behavior:smooth;overflow-x:hidden}body{overflow-x:hidden;position:relative}.wrap{max-width:1120px}
-.blob{position:absolute;border-radius:50%;filter:blur(90px);opacity:.55;pointer-events:none;z-index:-1}.b1{width:520px;height:520px;background:#5b21d6;top:-160px;left:-180px}.b2{width:420px;height:420px;background:#c6f43233;top:280px;right:-160px}
-.top{display:flex;justify-content:space-between;align-items:center}.top .btn{padding:10px 18px;font-size:15px;margin:0}
-.btn{display:inline-flex;align-items:center;gap:8px;background:#c6f432;color:#1d0f45;font-weight:800;padding:16px 26px;border-radius:16px;text-decoration:none;box-shadow:0 10px 40px #c6f43244;transition:transform .2s,box-shadow .2s}.btn:hover{transform:translateY(-2px);box-shadow:0 14px 50px #c6f43277}
-.ghost{display:inline-flex;padding:16px 22px;border-radius:16px;color:#efeaff;text-decoration:none;border:1px solid #4b2a9a;font-weight:700}.ghost:hover{background:#2a1466}
-.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:40px 0 30px;position:relative}
-.pill{display:inline-flex;align-items:center;gap:8px;background:#2a1466;border:1px solid #4b2a9a;border-radius:999px;padding:7px 14px;font-size:14px;color:#cfc3f5}
-.live{width:9px;height:9px;border-radius:50%;background:#c6f432;box-shadow:0 0 0 0 #c6f432aa;animation:pulse 1.8s infinite}@keyframes pulse{70%{box-shadow:0 0 0 10px #c6f43200}100%{box-shadow:0 0 0 0 #c6f43200}}
-.hero h1{font-size:clamp(36px,6vw,64px);line-height:1.04;letter-spacing:-.02em;margin:18px 0 16px}.hero h1 em{font-style:normal;color:#c6f432}
-.hero .lead{font-size:20px;max-width:540px}.actions{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 14px}.trust{color:#a99bd6;font-size:14px}
-.phone{width:min(330px,100%);margin:0 auto;background:#0b0420;border:10px solid #241052;border-radius:44px;padding:16px 12px 20px;box-shadow:0 30px 80px #000a,0 0 0 1px #4b2a9a inset;transform:rotate(2deg);animation:float 6s ease-in-out infinite}
-@keyframes float{50%{transform:rotate(2deg) translateY(-12px)}}.chat-h{display:flex;gap:10px;align-items:center;padding:4px 6px 12px;border-bottom:1px solid #241052;font-weight:700;font-size:15px}.chat-h small{display:block;color:#8f82bd;font-weight:400;font-size:12px}
-.msg{background:#1f0d4a;border-radius:16px 16px 16px 4px;padding:12px 14px;margin-top:14px;font-size:14px;line-height:1.45;animation:pop .6s .4s both}.msg .b{color:#c6f432;font-weight:700}.msg p{margin:6px 0;color:#e4ddff;white-space:pre-line}
-.kb{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:8px;animation:pop .6s .8s both}.kb span{background:#2a1466;border-radius:10px;text-align:center;padding:8px 4px;font-size:12.5px;font-weight:600}.kb span:last-child{grid-column:span 2;background:#c6f432;color:#1d0f45}
-@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.97)}}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:30px 0}.stats div{background:#1f0d4a99;border:1px solid #3d2283;border-radius:20px;padding:20px;text-align:center}.stats b{display:block;font-size:34px;color:#c6f432;line-height:1.1}.stats span{color:#cfc3f5;font-size:14px}
-section{padding:34px 0}.sec-h{text-align:center;margin-bottom:22px}.sec-h h2{font-size:clamp(28px,4vw,40px);margin:0 0 8px;letter-spacing:-.01em}.sec-h p{color:#cfc3f5;margin:0}
-.orders{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.orders .card{margin:0;display:flex;flex-direction:column;transition:transform .2s,border-color .2s}.orders .card:hover{transform:translateY(-4px);border-color:#c6f432}.orders .card blockquote{flex:none;font-size:15px;height:200px;max-height:200px;overflow:hidden;-webkit-mask-image:linear-gradient(#000 70%,transparent);mask-image:linear-gradient(#000 70%,transparent)}.orders .card .m{flex-direction:column;align-items:stretch;text-align:center;margin-top:auto}
-.vs{display:grid;grid-template-columns:1fr 1fr;gap:16px}.vs>div{border-radius:22px;padding:24px 26px}.vs ul{margin:12px 0 0;padding:0;list-style:none}.vs li{padding:7px 0}.bad{background:#1a0c3a;border:1px solid #3a2462;color:#b9add9}.good{background:linear-gradient(135deg,#2f1580,#1f0d4a);border:1px solid #c6f43288}
-.feats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.feats div{background:#1f0d4a;border:1px solid #3d2283;border-radius:20px;padding:22px}.feats i{font-style:normal;font-size:30px}.feats b{display:block;margin:10px 0 6px;font-size:18px}.feats p{margin:0;color:#cfc3f5;font-size:15px}
-.final{text-align:center;background:linear-gradient(135deg,#3b1789,#1f0d4a);border:1px solid #4b2a9a;border-radius:30px;padding:46px 24px;margin:30px 0}.final h2{font-size:clamp(28px,4vw,42px);margin:0 0 10px}
-.reveal{animation:pop .8s both}
-@media(max-width:860px){.hero{grid-template-columns:1fr;text-align:center}.hero .lead{margin:0 auto}.actions{justify-content:center}.stats{grid-template-columns:1fr 1fr}.orders,.feats,.vs{grid-template-columns:1fr}.phone{transform:none;animation:none}}</style></head>
-<body><div class="blob b1"></div><div class="blob b2"></div><div class="wrap">
-<header class="top"><a href="./"><svg width="34" height="41" viewBox="0 0 200 240" aria-hidden="true"><path d="M100 236 C 62 182, 8 146, 8 98 A 92 92 0 1 1 192 98 C 192 146, 138 182, 100 236 Z" fill="#c6f432"/><path d="M60 48 V 138 Q 60 158 80 158 H 152" fill="none" stroke="#1d0f45" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/><rect x="88" y="62" width="70" height="72" rx="12" fill="#fff" stroke="#1d0f45" stroke-width="7"/><rect x="88" y="62" width="70" height="18" rx="9" fill="#1d0f45"/><path d="M91 80 H 155 V 92 Q 149 100 143 92 Q 137 100 131 92 Q 125 100 119 92 Q 113 100 107 92 Q 101 100 95 92 Q 91 97 91 92 Z" fill="#1d0f45"/><rect x="112" y="106" width="22" height="28" rx="3" fill="#1d0f45"/></svg><span>Лидоскоп</span></a><a class="btn" href="https://t.me/LidoskopLeadsBot?start=site" data-src>Открыть бота</a></header>
-<div class="hero"><div class="reveal">
-<span class="pill"><span class="live"></span>Работает 24/7 · 65 заказов за сутки</span>
-<h1>Заказы для фрилансеров <em>приходят сами</em></h1>
-<p class="lead">Лидоскоп читает ~100 Telegram-чатов за тебя, выкидывает фейки и перекупов и присылает только заказы твоей ниши — сразу, пока их не разобрали.</p>
-<div class="actions"><a class="btn" href="https://t.me/LidoskopLeadsBot?start=site" data-src>🔔 Получать заказы бесплатно</a><a class="ghost" href="#orders">Смотреть заказы ↓</a></div>
-<div class="trust">Бесплатно · без регистрации · 7 дней Pro в подарок</div>
-</div>
-<div class="phone" aria-hidden="true"><div class="chat-h"><svg width="30" height="36" viewBox="0 0 200 240" aria-hidden="true"><path d="M100 236 C 62 182, 8 146, 8 98 A 92 92 0 1 1 192 98 C 192 146, 138 182, 100 236 Z" fill="#c6f432"/><path d="M60 48 V 138 Q 60 158 80 158 H 152" fill="none" stroke="#1d0f45" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/><rect x="88" y="62" width="70" height="72" rx="12" fill="#fff" stroke="#1d0f45" stroke-width="7"/><rect x="88" y="62" width="70" height="18" rx="9" fill="#1d0f45"/><path d="M91 80 H 155 V 92 Q 149 100 143 92 Q 137 100 131 92 Q 125 100 119 92 Q 113 100 107 92 Q 101 100 95 92 Q 91 97 91 92 Z" fill="#1d0f45"/><rect x="112" y="106" width="22" height="28" rx="3" fill="#1d0f45"/></svg><div>Лидоскоп<small>бот</small></div></div>
-<div class="msg"><div class="b">🔥 Новый заказ · Дизайн, Веб-дизайн</div><p>🌕 Ищем веб-дизайнера на Тильду! 🎨
+<meta name="theme-color" content="#12062e"><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;700;800&display=swap"><style>*{box-sizing:border-box}html{scroll-behavior:smooth;overflow-x:hidden}
+body{margin:0;font:17px/1.55 Manrope,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#efeaff;background:#08021a;overflow-x:hidden}
+a{color:inherit}h1,h2,h3{font-family:Unbounded,Manrope,system-ui,sans-serif;letter-spacing:-.02em}
+.frame{position:relative;max-width:1280px;margin:14px auto;background:#100630;border:1px solid #ffffff12;border-radius:40px;overflow:hidden;box-shadow:0 30px 120px #5c2df030}
+.frame:before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(40% 25% at 0 45%,#5c2df026,#0000),radial-gradient(35% 20% at 100% 72%,#c6f43212,#0000)}
+.in{position:relative;max-width:1120px;margin:0 auto;padding:0 24px}
+.hero{position:relative;margin:12px;border-radius:32px;color:#fff;overflow:hidden;border:1px solid #ffffff14;background:radial-gradient(55% 60% at 50% 112%,#7547ffd9 0,#7547ff00 70%),radial-gradient(35% 40% at 90% 0,#9c7bff59 0,#9c7bff00 70%),radial-gradient(30% 35% at 6% 18%,#c6f43226 0,#c6f43200 70%),linear-gradient(180deg,#2a0f7a 0,#1b0957 50%,#2b0f86 100%)}
+.hero:after{content:"";position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(#ffffff09 1px,#0000 1px),linear-gradient(90deg,#ffffff09 1px,#0000 1px);background-size:48px 48px;-webkit-mask-image:radial-gradient(70% 55% at 50% 25%,#000,#0000);mask-image:radial-gradient(70% 55% at 50% 25%,#000,#0000)}
+.hero>*{position:relative;z-index:1}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:22px 30px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:21px;color:#fff}
+.links{display:flex;gap:26px;font-size:15px;font-weight:600}.links a{text-decoration:none;opacity:.75;transition:opacity .2s,color .2s}.links a:hover{opacity:1;color:#c6f432}
+.pillbtn{display:inline-flex;align-items:center;gap:10px;background:#ffffff14;border:1px solid #ffffff26;color:#fff;font-weight:700;font-size:15px;padding:11px 20px;border-radius:999px;text-decoration:none;backdrop-filter:blur(8px);transition:background .25s,color .25s}.pillbtn:hover{background:#c6f432;color:#1d0f45}
+.hero h1{text-align:center;font-weight:700;font-size:clamp(34px,5.6vw,72px);line-height:1.02;margin:34px auto 0;max-width:15ch}.hero h1 em{font-style:normal;color:#c6f432;text-shadow:0 0 50px #c6f43266}
+.rot{display:flex;align-items:center;justify-content:center;gap:16px;margin:24px auto 0;font-size:clamp(15px,1.8vw,19px);font-weight:600;color:#e4ddff}
+.rot button{width:40px;height:40px;border-radius:50%;border:1px solid #ffffff22;background:#ffffff12;color:#fff;font-size:20px;cursor:pointer;transition:background .2s,color .2s}.rot button:hover{background:#c6f432;color:#1d0f45}
+.rot span{min-width:min(420px,60vw);text-align:center;transition:opacity .35s,transform .35s}.rot span.out{opacity:0;transform:translateY(8px)}
+.acts{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin:28px 0 0}
+.lime{position:relative;overflow:hidden;display:inline-flex;align-items:center;gap:10px;background:#c6f432;color:#1d0f45;font-weight:800;padding:17px 28px;border-radius:999px;text-decoration:none;box-shadow:0 14px 40px #c6f43240;transition:transform .2s,box-shadow .2s}.lime:hover{transform:translateY(-3px);box-shadow:0 18px 60px #c6f43277}
+.lime:after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,#fff0,#ffffffaa,#fff0);transform:skewX(-20deg);animation:shine 5s 1.5s infinite}@keyframes shine{0%{left:-60%}25%,100%{left:130%}}
+.glass{display:inline-flex;align-items:center;padding:17px 26px;border-radius:999px;background:#ffffff12;color:#fff;font-weight:700;text-decoration:none;backdrop-filter:blur(8px);border:1px solid #ffffff2a;transition:background .2s}.glass:hover{background:#ffffff24}
+.note{text-align:center;font-size:14px;color:#c9bdf0;margin-top:14px}
+.live{display:inline-block;width:8px;height:8px;border-radius:50%;background:#c6f432;margin-right:8px;vertical-align:1px;animation:pulse 1.8s infinite}@keyframes pulse{0%{box-shadow:0 0 0 0 #c6f432aa}70%,100%{box-shadow:0 0 0 9px #c6f43200}}
+.stage{position:relative;height:740px;margin-top:40px}
+.phone{position:absolute;left:50%;top:0;width:330px;margin-left:-165px;height:690px;padding:11px;border-radius:58px;background:linear-gradient(135deg,#6d6690 0,#2a2442 18%,#15111f 48%,#2c2645 80%,#7a72a0 100%);box-shadow:inset 0 0 0 1.5px #ffffff38,inset 0 0 0 4px #09070f,0 50px 100px #000c,0 0 140px #7547ff59;z-index:3}
+.phone:before,.phone:after{content:"";position:absolute;width:4px;border-radius:3px}
+.phone:before{left:-3px;top:118px;height:182px;background:linear-gradient(#4a4366 0 30px,#0000 30px 56px,#4a4366 56px 116px,#0000 116px 128px,#4a4366 128px)}
+.phone:after{right:-3px;top:190px;height:96px;background:#4a4366}
+.scr{position:relative;height:100%;border-radius:47px;overflow:hidden;display:flex;flex-direction:column;background:#12062f;color:#efeaff}
+.scr:after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(120deg,#ffffff17 0,#fff0 30%,#fff0 70%,#ffffff08 100%);pointer-events:none}
+.isl{position:absolute;top:11px;left:50%;width:106px;margin-left:-53px;height:31px;border-radius:20px;background:#000;z-index:2}.isl:after{content:"";position:absolute;right:13px;top:10px;width:11px;height:11px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#4a4f9a,#0b0b1e 60%)}
+.sb{display:flex;justify-content:space-between;align-items:center;height:52px;padding:6px 26px 0 36px;font:700 15px/1 -apple-system,"SF Pro Text",Manrope,sans-serif;background:#1a0b44}.sb .ic{display:flex;align-items:center;gap:6px}.sb svg{fill:#fff}
+.bat{position:relative;width:25px;height:12px;border:1.5px solid #ffffff8c;border-radius:4px;padding:1px}.bat i{display:block;height:100%;width:78%;background:#fff;border-radius:2px}.bat:after{content:"";position:absolute;right:-4.5px;top:2.5px;width:2px;height:4px;border-radius:0 2px 2px 0;background:#ffffff8c}
+.tg-h{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:4px 14px 10px;background:#1a0b44;border-bottom:1px solid #ffffff12}.tg-h .bk{color:#a98bff;font-size:15px;font-weight:600;white-space:nowrap}.tg-h .ttl{text-align:center;font-weight:800;font-size:15px;line-height:1.25}.tg-h small{display:block;font-weight:500;color:#8f82bd;font-size:12px}.tg-h .av{justify-self:end;display:flex}
+.tg-body{flex:1;overflow:hidden;padding:12px 10px;background:radial-gradient(circle,#ffffff0e 1px,#0000 1.6px) 0 0/20px 20px,radial-gradient(circle at 20% 10%,#7547ff33,#0000 55%),linear-gradient(170deg,#1d0c4a,#12062f)}
+.day{width:max-content;margin:0 auto 10px;background:#00000047;color:#d9d0f7;font-size:11.5px;font-weight:700;padding:4px 11px;border-radius:999px}
+.tg-in{display:flex;align-items:center;gap:9px;padding:8px 12px 6px;background:#1a0b44;border-top:1px solid #ffffff10}.tg-in .f{flex:1;background:#0f0530;border:1px solid #ffffff17;border-radius:18px;padding:8px 14px;color:#7d70ab;font-size:14px}.tg-in svg{width:24px;height:24px;flex:none;fill:none;stroke:#8f82bd;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.home{display:grid;place-items:center;height:26px;background:#1a0b44}.home:before{content:"";width:122px;height:5px;border-radius:3px;background:#ffffffd9}
+.bub{background:#24114f;border:1px solid #ffffff10;border-radius:18px 18px 18px 6px;padding:13px 14px;font-size:13.5px;line-height:1.45;animation:rise .7s .5s both}
+.bub .tag{display:inline-block;background:#c6f4321f;color:#c6f432;font-weight:800;font-size:11.5px;padding:4px 9px;border-radius:999px}
+.bub .sum{font-family:Unbounded,Manrope,sans-serif;font-weight:700;font-size:20px;margin:8px 0 4px}
+.bub p{margin:6px 0 8px;color:#d6ccf5;white-space:pre-line}.bub .okk{color:#c6f432;font-weight:700;font-size:12.5px}.bub .okk time{float:right;color:#8f82bd;font-weight:500;font-size:11px;margin:2px 0 0 8px}
+.kb{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:8px;animation:rise .7s .9s both}.kb span{background:#24114f;border-radius:12px;text-align:center;padding:9px 4px;font-size:12.5px;font-weight:700;color:#c9b2ff}.kb span:last-child{grid-column:span 2;background:#c6f432;color:#1d0f45}
+.sys{width:max-content;margin:14px auto 0;background:#ffffff0f;color:#9a8fc0;font-size:11.5px;font-weight:700;padding:5px 12px;border-radius:999px;animation:rise .7s 1.3s both}
+.fl{position:absolute;z-index:4;background:#1a0b44e0;color:#efeaff;border:1px solid #ffffff1c;border-radius:22px;padding:14px 16px;box-shadow:0 24px 60px #0009;backdrop-filter:blur(12px);font-size:14px;animation:float 7s ease-in-out infinite}
+.fl b{display:block;font-size:12px;color:#9a8fc0;font-weight:700;margin-bottom:8px;text-transform:uppercase;letter-spacing:.06em}
+.f-niche{left:6%;top:40px;width:210px}.f-niche div{display:flex;align-items:center;gap:9px;padding:5px 0;font-weight:600}
+.chk{width:20px;height:20px;border-radius:6px;background:#7547ff;display:inline-grid;place-items:center;color:#fff;font-size:12px}.chk.off{background:#ffffff1a}
+.f-spam{left:2%;top:250px;width:250px;animation-delay:-2s}.f-spam div{display:flex;justify-content:space-between;gap:8px;padding:6px 0;border-top:1px solid #ffffff10}.f-spam div:first-of-type{border:0}
+.f-spam s{color:#8f82bd}.f-spam i{font-style:normal;font-size:11px;font-weight:800;color:#ff7a9c;background:#ff3d6e22;border-radius:999px;padding:3px 8px;white-space:nowrap;align-self:center}
+.f-toast{right:4%;top:30px;width:290px;display:flex;gap:12px;align-items:center;animation-delay:-4s}.f-toast .ic{flex:none;width:46px;height:46px;border-radius:14px;background:#0b0420;border:1px solid #ffffff1a;display:grid;place-items:center}
+.f-toast small{display:block;color:#9a8fc0;font-size:12px}.f-toast strong{font-size:14.5px}
+.f-dup{right:7%;top:200px;width:230px;animation-delay:-1s}.dots{display:flex;margin:4px 0 10px}.dots span{width:34px;height:34px;border-radius:50%;border:3px solid #1a0b44;margin-right:-10px;display:grid;place-items:center;font-size:12px;font-weight:800;color:#fff}
+.f-dup .big{font-family:Unbounded,Manrope,sans-serif;font-weight:700;font-size:22px;color:#c6f432}
+.tile{position:absolute;z-index:4;width:84px;height:84px;border-radius:26px;background:linear-gradient(145deg,#d8ff5c,#a6d40f);display:grid;place-items:center;box-shadow:0 20px 40px #0007,0 0 40px #c6f43244,inset 0 2px 0 #ffffff88;left:22%;top:420px;animation:float 6s -3s ease-in-out infinite}
+.ball{position:absolute;border-radius:50%;z-index:2;animation:float 9s ease-in-out infinite}
+.b-lime{width:230px;height:230px;right:22%;top:300px;background:radial-gradient(circle at 32% 28%,#fff 0,#f2ffc2 7%,#c6f432 32%,#8fb514 70%,#5a7406 100%);box-shadow:inset -18px -26px 40px #3c4d0055,0 40px 70px #0007,0 0 80px #c6f43233}
+.b-purple{width:150px;height:150px;left:24%;top:150px;background:radial-gradient(circle at 32% 28%,#fff 0,#e5d9ff 8%,#a582ff 34%,#6a3df0 70%,#3a149e 100%);box-shadow:inset -12px -18px 30px #1d0f4544,0 30px 60px #0007;animation-delay:-4s}
+.b-stripe{width:110px;height:110px;right:3%;top:400px;background:radial-gradient(circle at 30% 26%,#ffffffcc 0,#ffffff00 38%),radial-gradient(circle at 70% 80%,#1d0f4566 0,#1d0f4500 60%),repeating-linear-gradient(105deg,#c6f432 0 9px,#9fcc12 9px 18px);box-shadow:0 26px 50px #0007;animation-delay:-6s}
+.b-pearl{width:64px;height:64px;left:36%;top:-10px;background:radial-gradient(circle at 32% 28%,#fff 0,#f3eeff 25%,#c9b8f5 70%,#9b86d8 100%);box-shadow:0 16px 30px #0006;animation-delay:-2s}
+.ring{position:absolute;z-index:1;width:300px;height:300px;left:-60px;top:330px;border-radius:50%;background:conic-gradient(#c6f432,#7547ff,#c9b2ff,#c6f432);-webkit-mask:radial-gradient(circle,#0000 52%,#000 53%);mask:radial-gradient(circle,#0000 52%,#000 53%);transform:rotate(-18deg) rotateX(62deg);animation:spin 14s linear infinite;opacity:.9}
+@keyframes spin{to{transform:rotate(-18deg) rotateX(62deg) rotateZ(360deg)}}
+@keyframes float{50%{transform:translateY(-14px)}}@keyframes rise{from{opacity:0;transform:translateY(16px)}}
+.tick{position:relative;z-index:2;background:#c6f432;color:#1d0f45;overflow:hidden;white-space:nowrap;padding:16px 0;margin:26px -20px 0;transform:rotate(-1.4deg);box-shadow:0 20px 60px #c6f43226}.tick div{display:inline-block;animation:tick 38s linear infinite}
+.tick span{font-family:Unbounded,Manrope,sans-serif;font-weight:700;font-size:18px;margin:0 18px}.tick span:after{content:"✦";margin-left:36px;color:#7547ff}.tick em{font-style:normal;color:#5c2df0}@keyframes tick{to{transform:translateX(-50%)}}
+section{padding:90px 0 20px}.lbl{display:block;text-align:center;color:#9a8fc0;font-weight:600;font-size:15px}
+.big{text-align:center;font-weight:800;text-transform:uppercase;font-size:clamp(28px,4.4vw,56px);line-height:1.04;margin:14px auto;max-width:24ch;color:#fff}.big em{font-style:normal;color:#c6f432}
+.sub{text-align:center;color:#b9acdf;max-width:560px;margin:0 auto 40px}
+.bento{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:minmax(190px,auto);gap:16px}
+.bx{position:relative;border-radius:28px;padding:24px;overflow:hidden;background:linear-gradient(160deg,#1f0e4d,#150838);border:1px solid #ffffff12;transition:transform .3s,border-color .3s,box-shadow .3s}.bx:hover{transform:translateY(-4px);border-color:#c6f43255;box-shadow:0 20px 60px #7547ff26}
+.bx h3{font-size:22px;margin:14px 0 8px;line-height:1.15}.bx p{margin:0;color:#b9acdf;font-size:15.5px}.bx>*{position:relative;z-index:1}.bx>.ball{position:absolute;z-index:0;animation:none}
+.w2{grid-column:span 2}.h2{grid-row:span 2;display:flex;flex-direction:column}.h2 .chip{align-self:flex-start}.h2 .fakes{margin-top:auto;padding-top:20px}
+.dark{background:#0a031f}.violet{background:linear-gradient(150deg,#7547ff,#4b1fd6);border-color:#ffffff22}.violet p{color:#e7ddff}.limebx{background:#c6f432;color:#1d0f45}.limebx p{color:#2c3a00}
+.chip{display:inline-flex;align-items:center;gap:10px;border-radius:999px;padding:6px 6px 6px 14px;font-weight:700;font-size:14px;background:#ffffff14;color:#fff}.chip i{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:#c6f432;color:#1d0f45;font-style:normal;font-size:13px;transition:transform .3s}.bx:hover .chip i{transform:rotate(45deg)}
+.limebx .chip{background:#1d0f45;color:#fff}
+.num{font-family:Unbounded,Manrope,sans-serif;font-weight:800;font-size:64px;line-height:1;margin-top:10px}
+.radar{position:relative;width:150px;height:150px;margin:22px auto 0;border-radius:50%;border:1px solid #c6f43240;background:repeating-radial-gradient(#0000 0 24px,#c6f4321f 25px 26px)}.radar:before{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(#c6f43266,#c6f43200 28%);animation:sweep 3.2s linear infinite}
+.radar i{position:absolute;width:9px;height:9px;border-radius:50%;background:#c6f432;left:68%;top:30%;box-shadow:0 0 14px #c6f432;animation:pulse 1.8s infinite}@keyframes sweep{to{transform:rotate(1turn)}}
+.fakes{display:grid;gap:8px}.fakes div{display:flex;justify-content:space-between;gap:10px;background:#ffffff0d;border-radius:14px;padding:10px 14px;font-size:14px}.fakes s{color:#8f82bd}.fakes i{font-style:normal;color:#ff7a9c;font-weight:700;font-size:12.5px}.fakes div:last-child{background:#c6f43214;border:1px solid #c6f43240}
+.stack{position:relative;height:120px;margin-top:16px}.stack div{position:absolute;left:0;right:0;background:#2a1466;border-radius:14px;padding:10px 14px;font-size:13.5px;font-weight:600;color:#d6ccf5}
+.stack div:nth-child(1){top:0;transform:scale(.88);opacity:.45;color:#0000}.stack div:nth-child(2){top:14px;transform:scale(.94);opacity:.7;color:#0000}.stack div:nth-child(3){top:30px;background:#7547ff;color:#fff}
+.draft{margin-top:16px;background:#ffffff1a;border-radius:16px 16px 16px 4px;padding:14px 16px;font-size:14.5px;line-height:1.5}.draft:after{content:"";display:inline-block;width:2px;height:16px;background:#c6f432;margin-left:3px;vertical-align:-3px;animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+.ords{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.ord{background:linear-gradient(160deg,#1f0e4d,#150838);border:1px solid #ffffff12;border-radius:28px;padding:22px;display:flex;flex-direction:column;transition:transform .3s,border-color .3s,box-shadow .3s}.ord:hover{transform:translateY(-6px);border-color:#c6f43266;box-shadow:0 24px 60px #7547ff33}
+.ord .top{display:flex;justify-content:space-between;align-items:center;gap:8px}.ord .tag{background:#7547ff2e;color:#c9b2ff;font-weight:800;font-size:12.5px;padding:5px 11px;border-radius:999px;max-width:75%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ord time{color:#8f82bd;font-size:13px;white-space:nowrap}.ord .sum{font-family:Unbounded,Manrope,sans-serif;font-weight:700;font-size:24px;margin:14px 0 2px;color:#fff}.ord .sum.none{color:#8f82bd;font-size:16px}
+.ord p{margin:10px 0 16px;color:#d6ccf5;font-size:15px;white-space:pre-line;height:190px;overflow:hidden;-webkit-mask-image:linear-gradient(#000 65%,#0000);mask-image:linear-gradient(#000 65%,#0000)}
+.ord .okk{color:#c6f432;font-weight:700;font-size:13.5px;margin-bottom:12px}.ord a{margin-top:auto;display:flex;justify-content:space-between;align-items:center;background:#ffffff0f;border:1px solid #ffffff1a;color:#fff;text-decoration:none;font-weight:700;padding:8px 8px 8px 18px;border-radius:999px;font-size:15px;transition:background .25s,color .25s}.ord a:hover{background:#c6f432;color:#1d0f45}
+.ord a i{width:36px;height:36px;border-radius:50%;background:#c6f432;color:#1d0f45;display:grid;place-items:center;font-style:normal}.ord a:hover i{background:#1d0f45;color:#c6f432}
+.center{text-align:center;margin-top:30px}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:16px}.vs>div{border-radius:32px;padding:30px;min-height:330px;position:relative;overflow:hidden}
+.vs h3{font-size:24px;margin:0 0 18px}.bad{background:#0a031f;border:1px solid #ffffff10;color:#9a8fc0}.good{background:linear-gradient(150deg,#7547ff,#4b1fd6);color:#fff}
+.mess span{display:block;width:max-content;max-width:92%;background:#ffffff0d;color:#b9acdf;border-radius:14px;padding:8px 12px;font-size:13.5px;margin:7px 0}.mess span:nth-child(2n){margin-left:auto}.mess span:nth-child(3n){opacity:.55}
+.clean{background:#12062e;color:#efeaff;border-radius:20px;padding:16px 18px;box-shadow:0 20px 50px #0006;max-width:330px}.clean small{color:#9a8fc0;font-weight:700}.clean div{font-family:Unbounded,Manrope,sans-serif;font-weight:700;font-size:20px;margin:6px 0;color:#c6f432}
+.good ul{margin:22px 0 0;padding:0;list-style:none}.good li{padding:6px 0;font-weight:600}.good li:before{content:"✓";display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#c6f432;color:#1d0f45;font-size:12px;margin-right:10px;font-weight:800}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.steps div{background:linear-gradient(160deg,#1f0e4d,#150838);border:1px solid #ffffff12;border-radius:28px;padding:26px;transition:border-color .3s}.steps div:hover{border-color:#c6f43255}
+.steps b{display:block;font-family:Unbounded,Manrope,sans-serif;font-size:56px;line-height:1;color:#0000;-webkit-text-stroke:2px #c6f432}.steps h3{font-size:20px;margin:18px 0 6px}.steps p{margin:0;color:#b9acdf}
+nav.niches{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}nav.niches a{background:#ffffff0d;border:1px solid #ffffff1a;color:#efeaff;padding:13px 20px;border-radius:999px;text-decoration:none;font-weight:700;transition:background .2s,color .2s,transform .2s}nav.niches a:hover{background:#c6f432;color:#1d0f45;transform:translateY(-2px)}
+.faq{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;align-items:start}.faq .big{text-align:left;margin:10px 0}.faq .lbl{text-align:left}
+details{background:linear-gradient(160deg,#1f0e4d,#150838);border:1px solid #ffffff12;border-radius:22px;padding:18px 22px;margin:0 0 10px;color:#b9acdf}summary{cursor:pointer;font-weight:800;color:#fff;list-style:none;display:flex;justify-content:space-between;gap:12px}summary::-webkit-details-marker{display:none}summary:after{content:"+";color:#c6f432;font-size:22px;line-height:1;transition:transform .3s}details[open] summary:after{transform:rotate(45deg)}details[open] summary{margin-bottom:8px}
+.final{position:relative;margin:90px 12px 12px;border-radius:32px;overflow:hidden;color:#fff;text-align:center;padding:90px 24px;border:1px solid #ffffff1a;background:radial-gradient(60% 80% at 50% 120%,#9c7bff 0,#9c7bff00 70%),linear-gradient(180deg,#4b1fd6,#2a0f7a)}
+.final h2{font-size:clamp(28px,4.4vw,54px);line-height:1.05;margin:0 auto 14px;max-width:16ch;position:relative;z-index:3}.final p{opacity:.85;margin:0 0 30px;position:relative;z-index:3}.final .lime{z-index:3}
+footer{color:#8f82bd;font-size:14px;padding:30px 36px 36px;display:flex;justify-content:space-between;gap:30px;align-items:center}footer .brand{font-size:18px}
+.js .rv{opacity:0;translate:0 34px;transition:opacity .8s ease,translate .8s cubic-bezier(.2,.7,.2,1),transform .3s,border-color .3s,box-shadow .3s,background .25s}.js .rv.on{opacity:1;translate:none}
+.js .bento .rv:nth-child(2),.js .ords .rv:nth-child(2),.js .steps .rv:nth-child(2){transition-delay:.12s,.12s,0s,0s,0s,0s}.js .bento .rv:nth-child(3),.js .ords .rv:nth-child(3),.js .steps .rv:nth-child(3){transition-delay:.24s,.24s,0s,0s,0s,0s}.js .bento .rv:nth-child(n+4){transition-delay:.1s,.1s,0s,0s,0s,0s}
+@media(max-width:1000px){.links{display:none}.f-niche,.f-dup{display:none}.f-spam{left:2%;top:330px}.f-toast{right:2%;top:10px}.tile{left:6%;top:120px}.b-purple{left:8%}.b-lime{right:4%}.bento{grid-template-columns:1fr 1fr}.ords,.steps{grid-template-columns:1fr}.faq{grid-template-columns:1fr}.faq .big,.faq .lbl{text-align:center}}
+@media(max-width:640px){.frame{margin:0;border-radius:0;border:0}.hero{margin:8px;border-radius:26px}.nav{padding:16px 18px}.pillbtn{padding:9px 14px;font-size:14px}.stage{height:640px}.phone{width:292px;margin-left:-146px;height:608px;padding:10px;border-radius:52px}.scr{border-radius:42px}.sb{padding:6px 22px 0 30px}.isl{width:94px;margin-left:-47px;height:28px}.bub p{display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
+.f-spam{display:none}.f-toast{display:none}.tile,.b-stripe,.ring,.b-pearl{display:none}.b-lime{width:150px;height:150px;right:-40px;top:300px}.b-purple{width:100px;height:100px;left:-20px}
+.bento{grid-template-columns:1fr}.w2{grid-column:auto}.h2{grid-row:auto}.vs{grid-template-columns:1fr}section{padding:64px 0 10px}.final{margin:60px 8px 8px;padding:64px 20px}footer{flex-direction:column;text-align:center}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .rv{opacity:1;translate:none}}</style></head>
+<body><div class="frame">
+<div class="hero"><div class="nav"><a class="brand" href="./"><svg width="32" height="38" viewBox="0 0 200 240" aria-hidden="true"><path d="M100 236 C 62 182, 8 146, 8 98 A 92 92 0 1 1 192 98 C 192 146, 138 182, 100 236 Z" fill="#c6f432"/><path d="M60 48 V 138 Q 60 158 80 158 H 152" fill="none" stroke="#1d0f45" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/><rect x="88" y="62" width="70" height="72" rx="12" fill="#fff" stroke="#1d0f45" stroke-width="7"/><rect x="88" y="62" width="70" height="18" rx="9" fill="#1d0f45"/><path d="M91 80 H 155 V 92 Q 149 100 143 92 Q 137 100 131 92 Q 125 100 119 92 Q 113 100 107 92 Q 101 100 95 92 Q 91 97 91 92 Z" fill="#1d0f45"/><rect x="112" y="106" width="22" height="28" rx="3" fill="#1d0f45"/></svg><span>Лидоскоп</span></a>
+<div class="links"><a href="#orders">Заказы</a><a href="#how">Как это работает</a><a href="#niches">Ниши</a><a href="#faq">Вопросы</a></div><a class="pillbtn" href="https://t.me/LidoskopLeadsBot?start=site" data-src>Открыть бота</a></div>
+<h1>Заказы сами находят <em>тебя</em></h1>
+<div class="rot"><button type="button" aria-label="Назад" data-d="-1">‹</button><span id="rot">Убирает фейки, перекупов и «работу без опыта»</span><button type="button" aria-label="Дальше" data-d="1">›</button></div>
+<div class="acts"><a class="lime" href="https://t.me/LidoskopLeadsBot?start=site" data-src>Получать заказы бесплатно <span aria-hidden="true">→</span></a><a class="glass" href="#orders">Смотреть заказы</a></div>
+<div class="note">61 проверенный заказ за сутки · бесплатно · 7 дней Pro в подарок</div>
+<div class="stage" aria-hidden="true"><div class="ring"></div><div class="ball b-pearl"></div><div class="ball b-purple"></div><div class="ball b-lime"></div><div class="ball b-stripe"></div><div class="tile"><svg width="40" height="48" viewBox="0 0 200 240" aria-hidden="true"><path d="M100 236 C 62 182, 8 146, 8 98 A 92 92 0 1 1 192 98 C 192 146, 138 182, 100 236 Z" fill="#c6f432"/><path d="M60 48 V 138 Q 60 158 80 158 H 152" fill="none" stroke="#1d0f45" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/><rect x="88" y="62" width="70" height="72" rx="12" fill="#fff" stroke="#1d0f45" stroke-width="7"/><rect x="88" y="62" width="70" height="18" rx="9" fill="#1d0f45"/><path d="M91 80 H 155 V 92 Q 149 100 143 92 Q 137 100 131 92 Q 125 100 119 92 Q 113 100 107 92 Q 101 100 95 92 Q 91 97 91 92 Z" fill="#1d0f45"/><rect x="112" y="106" width="22" height="28" rx="3" fill="#1d0f45"/></svg></div>
+<div class="fl f-niche"><b>Твои ниши</b><div><span class="chk">✓</span>Дизайн</div><div><span class="chk">✓</span>Видеомонтаж</div><div><span class="chk off"></span>SMM</div><div><span class="chk">✓</span>Разработка</div></div>
+<div class="fl f-spam"><b>Отсеяно фильтром</b><div><s>Работа без опыта, 5000/день</s><i>фейк</i></div><div><s>Курс «Стань дизайнером»</s><i>реклама</i></div><div><s>Оплата за заявку</s><i>перекуп</i></div></div>
+<div class="fl f-toast"><div class="ic"><svg width="26" height="31" viewBox="0 0 200 240" aria-hidden="true"><path d="M100 236 C 62 182, 8 146, 8 98 A 92 92 0 1 1 192 98 C 192 146, 138 182, 100 236 Z" fill="#c6f432"/><path d="M60 48 V 138 Q 60 158 80 158 H 152" fill="none" stroke="#1d0f45" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/><rect x="88" y="62" width="70" height="72" rx="12" fill="#fff" stroke="#1d0f45" stroke-width="7"/><rect x="88" y="62" width="70" height="18" rx="9" fill="#1d0f45"/><path d="M91 80 H 155 V 92 Q 149 100 143 92 Q 137 100 131 92 Q 125 100 119 92 Q 113 100 107 92 Q 101 100 95 92 Q 91 97 91 92 Z" fill="#1d0f45"/><rect x="112" y="106" width="22" height="28" rx="3" fill="#1d0f45"/></svg></div><div><small>Лидоскоп · сейчас</small><strong>Новый заказ</strong></div></div>
+<div class="fl f-dup"><b>Дубли склеены</b><div class="dots"><span style="background:#7547ff">Д</span><span style="background:#e0335f">З</span><span style="background:#0ea5e9">Ф</span><span style="background:#9fcc12">W</span><span style="background:#f59e0b">+1</span></div><div class="big">5 чатов → 1</div></div>
+<div class="phone"><div class="scr"><div class="isl"></div>
+<div class="sb"><span id="clk">15:56</span><span class="ic"><svg width="17" height="11" viewBox="0 0 18 12"><rect y="8" width="3" height="4" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" width="3" height="12" rx="1"/></svg><svg width="15" height="11" viewBox="0 0 16 12"><path d="M8 2.2c2.4 0 4.6.9 6.3 2.5l1.2-1.3A10.6 10.6 0 0 0 8 .4 10.6 10.6 0 0 0 .5 3.4l1.2 1.3A8.9 8.9 0 0 1 8 2.2Zm0 3.6c1.4 0 2.7.5 3.7 1.4l1.2-1.3A7.2 7.2 0 0 0 8 4a7.2 7.2 0 0 0-4.9 1.9l1.2 1.3c1-.9 2.3-1.4 3.7-1.4Zm0 3.5c.5 0 1 .2 1.3.5L8 11.6 6.7 9.8c.3-.3.8-.5 1.3-.5Z"/></svg><span class="bat"><i></i></span></span></div>
+<div class="tg-h"><span class="bk">‹ Чаты</span><div class="ttl">Лидоскоп<small>бот</small></div><span class="av"><svg width="34" height="41" viewBox="0 0 200 240" aria-hidden="true"><path d="M100 236 C 62 182, 8 146, 8 98 A 92 92 0 1 1 192 98 C 192 146, 138 182, 100 236 Z" fill="#c6f432"/><path d="M60 48 V 138 Q 60 158 80 158 H 152" fill="none" stroke="#1d0f45" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/><rect x="88" y="62" width="70" height="72" rx="12" fill="#fff" stroke="#1d0f45" stroke-width="7"/><rect x="88" y="62" width="70" height="18" rx="9" fill="#1d0f45"/><path d="M91 80 H 155 V 92 Q 149 100 143 92 Q 137 100 131 92 Q 125 100 119 92 Q 113 100 107 92 Q 101 100 95 92 Q 91 97 91 92 Z" fill="#1d0f45"/><rect x="112" y="106" width="22" height="28" rx="3" fill="#1d0f45"/></svg></span></div><div class="tg-body"><div class="day">Сегодня</div>
+<div class="bub"><span class="tag">Новый заказ · Дизайн</span><p>🌕 Ищем веб-дизайнера на Тильду! 🎨
 
 Нужен специалист для создания лендинга мастерской кухонь на заказ.
 
 Что важно:
-✅ Аккуратная верстка и удобство на мобильных
-✅ Блок с…</p><div style="color:#c6f432;font-size:12.5px">✅ Прошёл антифейк-фильтр</div></div>
-<div class="kb"><span>📩 Контакт</span><span>✍️ Отклик</span><span>✅ Я откликнулся</span></div></div>
-</div>
-<div class="stats"><div><b>~100</b><span>Telegram-чатов проверяет бот</span></div><div><b>65</b><span>проверенных заказов за сутки</span></div><div><b>25+</b><span>ниш на выбор</span></div><div><b>1 раз</b><span>каждый заказ — без дублей</span></div></div>
-<section id="orders"><div class="sec-h"><span class="pill"><span class="live"></span>Обновляется автоматически</span><h2>Последние заказы</h2><p>Настоящие заказы из чатов за последние часы. Контакт заказчика — в боте.</p></div>
-<div class="orders"><article class="card"><div class="t">🔥 Заказ · Дизайн, Веб-дизайн</div>
-<blockquote>🌕 Ищем веб-дизайнера на Тильду! 🎨
+✅ Аккуратная верстка и удобство на…</p><div class="okk">✓ Прошёл антифейк-фильтр<time>15:56</time></div></div>
+<div class="kb"><span>Контакт</span><span>Отклик</span><span>Я откликнулся</span></div><div class="sys">фильтр убрал 9 фейков и 4 дубля</div></div>
+<div class="tg-in"><svg viewBox="0 0 24 24"><path d="M21 11.5l-8.6 8.6a5 5 0 0 1-7.1-7.1l8.6-8.6a3.3 3.3 0 0 1 4.7 4.7l-8.6 8.6a1.7 1.7 0 0 1-2.4-2.4l7.9-7.9"/></svg><span class="f">Сообщение</span><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></div><div class="home"></div></div></div></div></div>
+<div class="tick" aria-hidden="true"><div><span>Дизайн <em>29</em></span><span>Видеомонтаж <em>51</em></span><span>SMM и маркетинг <em>27</em></span><span>Разработка <em>34</em></span><span>Тексты <em>13</em></span><span>Авито и маркетплейсы <em>8</em></span><span>Продюсирование <em>7</em></span><span>Удалёнка <em>35</em></span><span>Дизайн <em>29</em></span><span>Видеомонтаж <em>51</em></span><span>SMM и маркетинг <em>27</em></span><span>Разработка <em>34</em></span><span>Тексты <em>13</em></span><span>Авито и маркетплейсы <em>8</em></span><span>Продюсирование <em>7</em></span><span>Удалёнка <em>35</em></span></div></div>
+<div class="in">
+<section id="about"><span class="lbl">(о боте)</span><h2 class="big">Личный скаут заказов <em>в&nbsp;твоём Telegram</em></h2><p class="sub">Лидоскоп круглосуточно читает чаты с заказами, выкидывает мусор и присылает только то, что подходит тебе.</p>
+<div class="bento">
+<div class="bx dark w2 h2"><span class="chip">Антифейк-фильтр <i>↗</i></span><h3>Только настоящие заказчики</h3><p>Перекупы, курсы, «работа без опыта» и боты отсеиваются до того, как ты их увидишь.</p><div class="radar" aria-hidden="true"><i></i></div>
+<div class="fakes"><div><s>Набираем удалёнщиков, 5000 в день</s><i>фейк</i></div><div><s>Курс «Фриланс с нуля» −70%</s><i>реклама</i></div><div><s>Продам базу заказчиков</s><i>спам</i></div><div><s>Возьму в команду, оплата за заявку</s><i>перекуп</i></div><div><span>Нужен логотип для кофейни, 15 000 ₽</span><i style="color:#c6f432">заказ ✓</i></div></div></div>
+<div class="bx limebx"><span class="chip">Охват <i>↗</i></span><div class="num" data-n="100" data-p="~">~100</div><p>Telegram-чатов читает бот за тебя</p></div>
+<div class="bx violet"><span class="chip">Сутки <i>↗</i></span><div class="num" data-n="61">61</div><p>проверенный заказ</p><div class="ball b-lime" style="width:110px;height:110px;right:-34px;top:-34px"></div></div>
+<div class="bx w2"><span class="chip">Склейка дублей <i>↗</i></span><h3>Один заказ — одно сообщение</h3><p>Заказчик разослал объявление в пять чатов — ты получишь его один раз.</p>
+<div class="stack"><div>Ищу монтажёра для Reels — чат №1</div><div>Ищу монтажёра для Reels — чат №2</div><div>Ищу монтажёра для Reels · из 5 чатов</div></div></div>
+<div class="bx violet w2"><span class="chip">Черновик отклика <i>↗</i></span><h3>Отклик уже написан</h3><div class="draft">Здравствуйте! Увидел ваш заказ на логотип. Делаю фирменный стиль для кафе — вот пара работ. Могу начать сегодня</div></div>
+<div class="bx"><span class="chip">Скорость <i>↗</i></span><h3>Мгновенно</h3><p>Заказ приходит сразу, пока у него ещё нет 30 откликов.</p></div>
+<div class="bx dark"><span class="chip">Без повторов <i>↗</i></span><h3>«Я откликнулся»</h3><p>Отметил — и копии этого заказа больше не придут.</p></div>
+</div></section>
+<section id="orders"><span class="lbl"><span class="live"></span>живая лента</span><h2 class="big">Последние <em>заказы</em></h2><p class="sub">Настоящие заказы из чатов за последние часы. Контакты скрыты — они открываются в боте.</p>
+<div class="ords"><article class="ord"><div class="top"><span class="tag">Дизайн · Веб-дизайн</span><time>17 дек, 15:56</time></div>
+<div class="sum none">Цена договорная</div>
+<p>🌕 Ищем веб-дизайнера на Тильду! 🎨
 
 Нужен специалист для создания лендинга мастерской кухонь на заказ.
 
@@ -74,35 +170,11 @@ section{padding:34px 0}.sec-h{text-align:center;margin-bottom:22px}.sec-h h2{fon
 📢 Бот для заказчика
 📢 Бот для дизайнера
 🌑 Черный список (правила)
-👽 Бот собран в ProTalk
-
-Мы в TG
-Мы в MAX</blockquote>
-<div class="m"><span><span class="ok">✅ Прошёл антифейк-фильтр</span> · 17 декабря в 15:56 МСК</span><a href="https://t.me/LidoskopLeadsBot?start=s-zakaz_design-5069" rel="nofollow">📩 Контакт заказчика — в боте</a></div></article>
-<article class="card"><div class="t">🔥 Заказ · Рилс, Видеомонтаж, AI</div>
-<blockquote>🎬 Нужно видео, которое не захочется пролистать?
-Давайте знакомиться!
-
-Привет! Меня зовут Виталий Горлов. Я режиссёр монтажа и AI-креатор. Помогаю превращать идеи, исходники и даже самые смелые задумки в готовые видеопроекты.
-
-Чем могу быть полезен:
-
-🎥 Монтаж видео:
-• Reels, Shorts и вертикальные ролики;
-• рекламные и имиджевые видео;
-• интервью, подкасты и видеоблоги;
-• музыкальные клипы;
-• многокамерный монтаж;
-• видео для бизнеса и социальных сетей.
-
-🤖 AI-видеопроизводство:
-• генерация изображений и видеороликов;
-• создание AI-рекламы;
-• видеоролики с виртуальными аватарами;
-• оживление ф…</blockquote>
-<div class="m"><span><span class="ok">✅ Прошёл антифейк-фильтр</span> · 17 декабря в 15:45 МСК</span><a href="https://t.me/LidoskopLeadsBot?start=s-motionhunter-12406" rel="nofollow">📩 Контакт заказчика — в боте</a></div></article>
-<article class="card"><div class="t">🔥 Заказ · AI</div>
-<div class="b">💰 1 000 ₽</div><blockquote>🤖 AI-видео с говорящим персонажем для корпоратива
+👽 Б…</p><div class="okk">✓ Прошёл антифейк-фильтр</div>
+<a href="https://t.me/LidoskopLeadsBot?start=s-zakaz_design-5069" rel="nofollow">Контакт заказчика — в боте<i>↗</i></a></article>
+<article class="ord"><div class="top"><span class="tag">AI</span><time>17 дек, 15:25</time></div>
+<div class="sum">1 000 ₽</div>
+<p>🤖 AI-видео с говорящим персонажем для корпоратива
 🟢 разовый заказ · Kwork
 
 💸 до 1 000 ₽ (допустимо до 3 000 ₽)
@@ -112,23 +184,43 @@ section{padding:34px 0}.sec-h{text-align:center;margin-bottom:22px}.sec-h h2{fon
 Новогодний корпоративный детектив: нужен цельный ролик с реалистичным говорящим персонажем и русской озвучкой.
 ▸ Шесть реплик персонажа с паузами 5–10 с
 ▸ Реалистичная анимация, низкий мужской голос
-▸ Русская озвучка по ТЗ и фото</blockquote>
-<div class="m"><span><span class="ok">✅ Прошёл антифейк-фильтр</span> · 17 декабря в 15:25 МСК</span><a href="https://t.me/LidoskopLeadsBot?start=s-motion_order-2035" rel="nofollow">📩 Контакт заказчика — в боте</a></div></article></div>
-<div style="text-align:center;margin-top:22px"><a class="btn" href="https://t.me/LidoskopLeadsBot?start=site" data-src>Все заказы по моей нише →</a></div></section>
-<section><div class="sec-h"><h2>Хватит сидеть в 100 чатах</h2></div>
-<div class="vs"><div class="bad"><b>😩 Без Лидоскопа</b><ul><li>✖ Листаешь десятки чатов каждый день</li><li>✖ Половина — перекупы, курсы и «работа без опыта»</li><li>✖ Один заказ видишь в 5 чатах подряд</li><li>✖ Пока нашёл — уже 30 откликов</li></ul></div>
-<div class="good"><b>🚀 С Лидоскопом</b><ul><li>✔ Заказы твоей ниши сами приходят в Telegram</li><li>✔ Антифейк-фильтр убирает мусор</li><li>✔ Каждый заказ — один раз, без копий</li><li>✔ Готовый черновик отклика в один клик</li></ul></div></div></section>
-<section><div class="sec-h"><h2>Что умеет бот</h2></div>
-<div class="feats"><div><i>🛡️</i><b>Антифейк-фильтр</b><p>Отсеивает перекупов, рекламу курсов, «оплату за заявку» и ботов.</p></div><div><i>⚡</i><b>Мгновенно</b><p>Новый заказ приходит сразу — раньше, чем его увидят в чатах.</p></div><div><i>🎯</i><b>Только твоя ниша</b><p>Дизайн, монтаж, SMM, разработка, тексты и ещё 20+ направлений.</p></div><div><i>🧩</i><b>Склейка дублей</b><p>Один заказ из 5 чатов показывается один раз.</p></div><div><i>✍️</i><b>Черновик отклика</b><p>Бот пишет ответ заказчику — остаётся поправить и отправить.</p></div><div><i>✅</i><b>«Я откликнулся»</b><p>Отметил — и копии этого заказа больше не придут.</p></div></div></section>
-<section><div class="sec-h"><h2>Как начать — 30 секунд</h2></div>
-<div class="steps"><div><b>1. Открой бота</b><br>Нажми кнопку — откроется Telegram.</div><div><b>2. Выбери нишу</b><br>Отметь, какие заказы тебе интересны.</div><div><b>3. Получай заказы</b><br>Новые заказы приходят сами, с контактом и откликом.</div></div></section>
-<section><div class="sec-h"><h2>Заказы по нишам</h2></div><nav class="niches"><a href="zakazy/dizain/">Дизайн · 30</a><a href="zakazy/videomontazh/">Видеомонтаж · 51</a><a href="zakazy/smm-marketing/">SMM и маркетинг · 27</a><a href="zakazy/razrabotka/">Разработка · 35</a><a href="zakazy/kopirajting/">Тексты · 13</a><a href="zakazy/avito-marketplejsy/">Авито и маркетплейсы · 8</a><a href="zakazy/prodyusirovanie/">Продюсирование · 7</a><a href="zakazy/udalennaya-rabota/">Удалёнка · 35</a></nav></section>
-<section style="max-width:760px;margin:0 auto"><h2>Вопросы</h2>
+▸ Русская озвучка по ТЗ и фото</p><div class="okk">✓ Прошёл антифейк-фильтр</div>
+<a href="https://t.me/LidoskopLeadsBot?start=s-motion_order-2035" rel="nofollow">Контакт заказчика — в боте<i>↗</i></a></article>
+<article class="ord"><div class="top"><span class="tag">Рилс · Видеомонтаж</span><time>17 дек, 12:35</time></div>
+<div class="sum">400 $</div>
+<p>📱 Монтаж пачки мотивационных Shorts и Reels
+🟢 разовый заказ · Weblancer
+
+💸 400 $
+📐 вертикальные ролики 9:16 для Shorts, Reels, TikTok, пачка видео
+
+Разовый проект для нескольких монтажёров: собрать серию динамичных вертикальных роликов из предоставленных материалов.
+▸ Смонтировать серию вертикальных роликов
+▸ Работа из готовых исходников
+▸ Нужно быстро и качественно</p><div class="okk">✓ Прошёл антифейк-фильтр</div>
+<a href="https://t.me/LidoskopLeadsBot?start=s-motion_order-2027" rel="nofollow">Контакт заказчика — в боте<i>↗</i></a></article></div>
+<div class="center"><a class="lime" href="https://t.me/LidoskopLeadsBot?start=site" data-src>Все заказы по моей нише <span aria-hidden="true">→</span></a></div></section>
+<section><span class="lbl">(до и после)</span><h2 class="big">Хватит сидеть <em>в 100 чатах</em></h2>
+<div class="vs"><div class="bad"><h3>Без Лидоскопа</h3><div class="mess"><span>Работа на дому, 5000₽ в день!!!</span><span>Ищу дизайнера (уже 34 отклика)</span><span>Курс «Фриланс с нуля» −50%</span><span>Ищу дизайнера — тот же заказ, другой чат</span><span>Нужен монтажёр, оплата за заявку</span><span>Продам аккаунт Kwork</span></div></div>
+<div class="good"><h3>С Лидоскопом</h3><div class="clean"><small>Лидоскоп · только что</small><div>Новый заказ · Дизайн</div>Логотип для кофейни, 15 000 ₽ — контакт и отклик в один клик</div>
+<ul><li>Только твоя ниша</li><li>Без фейков и дублей</li><li>Раньше, чем увидят другие</li></ul></div></div></section>
+<section id="how"><span class="lbl">(как начать)</span><h2 class="big">Тридцать <em>секунд</em></h2>
+<div class="steps"><div><b>01</b><h3>Открой бота</h3><p>Нажми кнопку — откроется Telegram.</p></div><div><b>02</b><h3>Выбери нишу</h3><p>Дизайн, монтаж, SMM, разработка и ещё 20+ направлений.</p></div><div><b>03</b><h3>Получай заказы</h3><p>Новые заказы приходят сами — с контактом и откликом.</p></div></div></section>
+<section id="niches"><span class="lbl">(архив)</span><h2 class="big">Заказы <em>по нишам</em></h2><nav class="niches"><a href="zakazy/dizain/">Дизайн · 29</a><a href="zakazy/videomontazh/">Видеомонтаж · 51</a><a href="zakazy/smm-marketing/">SMM и маркетинг · 27</a><a href="zakazy/razrabotka/">Разработка · 34</a><a href="zakazy/kopirajting/">Тексты · 13</a><a href="zakazy/avito-marketplejsy/">Авито и маркетплейсы · 8</a><a href="zakazy/prodyusirovanie/">Продюсирование · 7</a><a href="zakazy/udalennaya-rabota/">Удалёнка · 35</a></nav></section>
+<section id="faq" class="faq"><div><span class="lbl">(вопросы)</span><h2 class="big">Частые <em>вопросы</em></h2></div><div>
 <details><summary>Откуда заказы?</summary>Бот круглосуточно читает около 100 открытых Telegram-чатов и каналов с заказами для фрилансеров.</details>
 <details><summary>Как убираются фейки?</summary>Антифейк-фильтр отсеивает перекупов, рекламу курсов, «работу без опыта с оплатой за заявку», ботов и повторы одного заказа из разных чатов.</details>
 <details><summary>Это бесплатно?</summary>Да. Бесплатно — до 5 новых заказов в день прямо в Telegram, новичкам 7 дней Pro в подарок.</details>
-<details><summary>Почему контакт скрыт?</summary>Чтобы заказчика не заваливали спамом. Контакт и готовый черновик отклика открываются в боте в один клик.</details></section>
-<div class="final"><h2>Следующий заказ может быть твоим</h2><p class="lead">Подключи Лидоскоп и получай заказы первым.</p><a class="btn" href="https://t.me/LidoskopLeadsBot?start=site" data-src>🔔 Открыть @LidoskopLeadsBot</a></div>
-<footer>Лидоскоп собирает заказы из открытых Telegram-чатов и скрывает контакты на сайте. Контакт заказчика и черновик отклика — в боте. Если вы автор заказа и хотите его убрать — напишите в бота.</footer></div>
-<script>(function(){var f=new URLSearchParams(location.search).get('from');if(!/^[a-z0-9]{1,12}$/.test(f||''))return;document.querySelectorAll('a[data-src]').forEach(function(a){a.href=a.href.replace('start=site','start=site_'+f)})})()</script>
+<details><summary>Почему контакт скрыт?</summary>Чтобы заказчика не заваливали спамом. Контакт и готовый черновик отклика открываются в боте в один клик.</details></div></section>
+</div>
+<div class="final"><div class="ball b-lime" style="left:6%;top:40px;width:140px;height:140px"></div><div class="ball b-purple" style="left:auto;right:8%;top:auto;bottom:30px;width:180px;height:180px;background:radial-gradient(circle at 32% 28%,#fff 0,#f3eeff 10%,#c9b2ff 40%,#8a63ff 80%)"></div>
+<h2>Следующий заказ может быть твоим</h2><p>Подключи Лидоскоп и получай заказы первым.</p><a class="lime" href="https://t.me/LidoskopLeadsBot?start=site" data-src>Открыть @LidoskopLeadsBot <span aria-hidden="true">→</span></a></div>
+<footer><a class="brand" href="./"><svg width="26" height="31" viewBox="0 0 200 240" aria-hidden="true"><path d="M100 236 C 62 182, 8 146, 8 98 A 92 92 0 1 1 192 98 C 192 146, 138 182, 100 236 Z" fill="#c6f432"/><path d="M60 48 V 138 Q 60 158 80 158 H 152" fill="none" stroke="#1d0f45" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/><rect x="88" y="62" width="70" height="72" rx="12" fill="#fff" stroke="#1d0f45" stroke-width="7"/><rect x="88" y="62" width="70" height="18" rx="9" fill="#1d0f45"/><path d="M91 80 H 155 V 92 Q 149 100 143 92 Q 137 100 131 92 Q 125 100 119 92 Q 113 100 107 92 Q 101 100 95 92 Q 91 97 91 92 Z" fill="#1d0f45"/><rect x="112" y="106" width="22" height="28" rx="3" fill="#1d0f45"/></svg><span>Лидоскоп</span></a><span>Лидоскоп собирает заказы из открытых Telegram-чатов и скрывает контакты на сайте. Контакт заказчика и черновик отклика — в боте. Если вы автор заказа и хотите его убрать — напишите в бота.</span></footer></div>
+<script>(function(){var f=new URLSearchParams(location.search).get('from');if(/^[a-z0-9]{1,12}$/.test(f||''))document.querySelectorAll('a[data-src]').forEach(function(a){a.href=a.href.replace('start=site','start=site_'+f)});
+var p=["Убирает фейки, перекупов и «работу без опыта»","Склеивает один заказ из пяти чатов в одно сообщение","Пишет черновик отклика — остаётся нажать «отправить»","Присылает заказ раньше, чем его увидят в чатах"],i=0,el=document.getElementById('rot'),t;var ck=document.getElementById('clk');function tick(){var d=new Date();ck.textContent=d.getHours()+':'+('0'+d.getMinutes()).slice(-2)}tick();setInterval(tick,20000);function go(d){el.className='out';setTimeout(function(){i=(i+d+p.length)%p.length;el.textContent=p[i];el.className=''},300)}
+function loop(){clearInterval(t);t=setInterval(function(){go(1)},3800)}document.querySelectorAll('.rot button').forEach(function(b){b.onclick=function(){go(+b.dataset.d);loop()}});loop()
+if(!('IntersectionObserver' in window))return;document.documentElement.classList.add('js')
+function count(n){var to=+n.dataset.n,pre=n.dataset.p||'',s=performance.now();if(!to)return;(function step(now){var k=Math.min((now-s)/1200,1);n.textContent=pre+Math.round(to*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(step)})(s)}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;e.target.classList.add('on');e.target.querySelectorAll('[data-n]').forEach(count);io.unobserve(e.target)})},{threshold:.15});
+document.querySelectorAll('.lbl,.big,.sub,.bx,.ord,.vs>div,.steps>div,nav.niches,details,.final h2').forEach(function(n){n.classList.add('rv');io.observe(n)})})()</script>
 </body></html>
